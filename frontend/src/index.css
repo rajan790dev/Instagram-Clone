@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "InstagramSansRegular";
+  src: url("./assets/fonts/InstagramSansRegular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --color-enabledBlue: #4150f7;
+  --color-disabledBlue: #3846b5;
+  --color-textGray: #a8a4a4;
+  --color-textPurple: #708df8;
+  --breakpoint-short: '1260px';
+}
+
+/* Background */
+html,
+body {
+  background-color: #0c1014;
+}
+
+/* default: scrollbar hidden */
+.simple-scroll {
+  height: 100%;
+  overflow-y: hidden;
+}
+
+/* hover pe scrollbar enable */
+.simple-scroll:hover {
+  overflow-y: auto;
+}
+
+/* Chrome / Edge */
+.simple-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.simple-scroll::-webkit-scrollbar-thumb {
+  background: #6c787f;
+  border-radius: 10px;
+}
+
+/* scrollbar buttons remove */
+.simple-scroll::-webkit-scrollbar-button {
+  display: none;
+}
